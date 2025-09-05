@@ -1,0 +1,80 @@
+.card {
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    background: #171717;
+}
+
+.numeroRanking {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.numeroRanking span {
+    font-size: 32px;
+    font-weight: bold;
+    color: #9f0712;    
+}
+
+.descricao {
+    width: 100%;
+    display: flex;
+    padding: 0 20px;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.descricao span {
+    font-size: 12px;
+    color: #737373;
+}
+
+.acoes {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+}
+
+.botaoAcao {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.botaoAcaoValidar {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    gap: 3px;
+    justify-content: center;
+    align-items: center;
+    color: #FFFFFF;
+    padding-right: 10px;
+    border-right: 1px solid #FFFFFF;
+}
+
+.botaoAcaoValidar:hover {
+    color: green;
+}
+
+.botaoAcaoInvalidar {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    gap: 3px;
+    justify-content: center;
+    align-items: center;
+    color: #FFFFFF;
+    padding-right: 10px;
+    border-right: 1px solid #FFFFFF;
+}
+
+.botaoAcaoInvalidar:hover {
+    color: red;
+}

@@ -1,0 +1,88 @@
+.container {
+  display: grid;
+  place-items: center;
+}
+
+main {
+  width: 100%;
+  max-width: 640px;
+  padding: 20px;
+}
+
+.sucessMessage {
+  font-size: 12px;
+  color: #008236;
+}
+
+.errorMessage {
+  font-size: 12px;
+  color: #9f0712;
+}
+
+.sugerirMusica {
+  padding: 20px;
+  border-radius: 8px;
+  background: #171717;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.sugerirMusica input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  margin-bottom: 5px;
+  background: #171717;
+  color: #FFFFFF;
+}
+
+.sugerirMusica input:focus {
+  outline: none;
+  background: #000000;
+}
+
+.sugerirMusica button {
+  padding: 8px 12px;
+  background: #9f0712;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.areaTopMusicas {
+  margin-top: 10px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px
+}
+
+.paginationContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 12px 0;
+  width: 100%;
+}
+
+.paginationContainer button {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  background: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.paginationContainer button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.paginationContainer span {
+  font-size: 14px;
+}
